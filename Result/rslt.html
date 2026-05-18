@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Result</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/skin-detection/assets/favicons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/skin-detection/assets/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/skin-detection/assets/favicons/favicon-16x16.png">
+<link rel="manifest" href="/skin-detection/assets/favicons/site.webmanifest">
+<link rel="stylesheet" href="/skin-detection/assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/skin-detection/assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bolder" href="/skin-detection/Main/Main.html">Skin Cancer Detection</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+<ul id="links" class="navbar-nav ms-auto mb-2 mb-lg-0">
+<li class="nav-item p-1"><a class="nav-link active" aria-current="page" href="/skin-detection/Result/rslt.html"><i class="fa-solid fa-square-poll-horizontal"></i> Result</a></li>
+<li class="nav-item p-1"><a class="nav-link" href="/skin-detection/Main/Main.html"><i class="fa-solid fa-house-user"></i> Home</a></li>
+<li class="nav-item p-1"><a class="nav-link" href="/skin-detection/Login/PR.html"><i class="fa-solid fa-arrow-right-to-bracket"></i> Login</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<span class="backbtn"><a href="/skin-detection/Main/Main.html" aria-label="Back to home"><i class="fa-solid fa-angle-left"></i></a></span>
+<main class="result-container" id="reportArea">
+<h2>AI Medical Report</h2>
+<img id="resultImage" alt="Selected skin image">
+<div class="main-result">
+<p><strong>Diagnosis:</strong> <span id="type"></span></p>
+<p><strong>Confidence:</strong> <span id="confidence"></span></p>
+<p><strong>Risk Level:</strong> <span id="risk"></span></p>
+</div>
+<div class="recommendation">
+<h5>Recommendation</h5>
+<p id="recommendation"></p>
+</div>
+<div class="details">
+<h4>Detailed Analysis</h4>
+<p>Melanoma: <span id="melanoma"></span></p>
+<p>Nevus: <span id="nevus"></span></p>
+<p>BCC: <span id="bcc"></span></p>
+</div>
+<div class="disclaimer">
+<strong>Medical disclaimer:</strong> This AI report is for screening support only and does not replace professional medical diagnosis, treatment, or a dermatologist consultation.
+</div>
+<button class="btn dwnld btn-warning" id="downloadReport">Download Report</button>
+</main>
+<script src="/skin-detection/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/skin-detection/assets/js/config.js"></script>
+<script src="/skin-detection/assets/js/ui.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

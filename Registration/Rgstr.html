@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/skin-detection/assets/favicons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/skin-detection/assets/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/skin-detection/assets/favicons/favicon-16x16.png">
+<link rel="manifest" href="/skin-detection/assets/favicons/site.webmanifest">
+<link rel="stylesheet" href="/skin-detection/assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/skin-detection/assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<span class="backbtn"><a href="/skin-detection/Login/PR.html" aria-label="Back to login"><i class="fa-solid fa-angle-left"></i></a></span>
+<div class="min-vh-100 container d-flex align-items-center py-4">
+<div class="row w-100 mx-auto align-items-center">
+<div class="col-lg-6 d-flex flex-column justify-content-center left-side">
+<img class="photo" src="/skin-detection/assets/images/register-visual.jpeg" alt="Skin care registration visual">
+<h1 class="fw-bold">Register Here</h1>
+<p class="mt-3 par">Create your account to upload a skin image, keep your report accessible, and continue with the medical review flow once the backend is connected.</p>
+<a class="btn btn-outline-dark login-link" href="/skin-detection/Login/PR.html">Already have an account? Login</a>
+</div>
+<form class="col-lg-6 shadow-lg p-5 right-side" id="registerForm">
+<div class="register-box">
+<h2 class="mb-4">Create Account</h2>
+<div class="row">
+<div class="col-md-6 mb-3"><input type="text" class="form-control" placeholder="First Name" required></div>
+<div class="col-md-6 mb-3"><input type="text" class="form-control" placeholder="Last Name" required></div>
+</div>
+<input type="email" class="form-control mb-3" placeholder="Email" required>
+<input type="password" class="form-control mb-3" placeholder="Password" required minlength="6">
+<input type="password" class="form-control mb-3" placeholder="Confirm Password" required minlength="6">
+<button type="submit" class="btn btn-warning w-100 mt-3">Create Account</button>
+<a class="btn btn-outline-dark w-100 mt-2" href="/skin-detection/Login/PR.html">Back to Login</a>
+</div>
+</form>
+</div>
+</div>
+<script src="/skin-detection/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/skin-detection/assets/js/config.js"></script>
+<script src="/skin-detection/assets/js/ui.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

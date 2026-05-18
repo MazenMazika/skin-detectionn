@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verify Code</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/skin-detection/assets/favicons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/skin-detection/assets/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/skin-detection/assets/favicons/favicon-16x16.png">
+<link rel="manifest" href="/skin-detection/assets/favicons/site.webmanifest">
+<link rel="stylesheet" href="/skin-detection/assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/skin-detection/assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<span class="backbtn"><a href="/skin-detection/Forgot/Frgt.html" aria-label="Back"><i class="fa-solid fa-angle-left"></i></a></span>
+<div class="big">
+  <form class="text" id="verifyForm">
+    <h3>Check Your Email</h3>
+    <p>We sent a verification code to your email. Enter it below.</p>
+    <div class="code-inputs" id="codeInputs">
+      <input type="text" maxlength="1" class="code-box" inputmode="numeric" pattern="[0-9]">
+      <input type="text" maxlength="1" class="code-box" inputmode="numeric" pattern="[0-9]">
+      <input type="text" maxlength="1" class="code-box" inputmode="numeric" pattern="[0-9]">
+      <input type="text" maxlength="1" class="code-box" inputmode="numeric" pattern="[0-9]">
+      <input type="text" maxlength="1" class="code-box" inputmode="numeric" pattern="[0-9]">
+      <input type="text" maxlength="1" class="code-box" inputmode="numeric" pattern="[0-9]">
+    </div>
+    <button class="boton" type="submit">Verify</button>
+    <p class="resend-text">Didn't receive it? <a href="#" id="resendBtn" class="resend-link">Resend code</a></p>
+  </form>
+</div>
+<script src="/skin-detection/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/skin-detection/assets/js/config.js"></script>
+<script src="/skin-detection/assets/js/ui.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
